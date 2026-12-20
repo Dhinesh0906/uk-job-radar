@@ -1,0 +1,25 @@
+# --- secrets: never commit ---
+.env
+.env.*
+!.env.example
+secrets/
+**/secrets/
+
+# --- personal / runtime data (CVs, answer bank DB, applications, Gmail data, browser profiles, logs) ---
+data/
+*.db
+*.sqlite*
+
+# --- environments, caches, builds ---
+.venv/
+.venv-*/
+__pycache__/
+*.pyc
+.pytest_cache/
+frontend/node_modules/
+frontend/dist/
+frontend/tsconfig.tsbuildinfo
+.DS_Store
+
+# personal copy of the Antigravity prompt (a placeholder template is committed instead)
+ANTIGRAVITY-APPLY-PROMPT.md
